@@ -1,0 +1,3 @@
+package com.factoryrewards.model;
+import jakarta.persistence.*;import java.time.Instant;
+@Entity @Table(name="reward_transactions") public class RewardTransaction {@Id @GeneratedValue(strategy=GenerationType.IDENTITY) private Long id;private String mobile;private String code;private int coins;private String productName;private Instant createdAt=Instant.now();public RewardTransaction(){}public RewardTransaction(String m,String c,int n,String p){mobile=m;code=c;coins=n;productName=p;}public Long getId(){return id;}public String getMobile(){return mobile;}public String getCode(){return code;}public int getCoins(){return coins;}public String getProductName(){return productName;}public Instant getCreatedAt(){return createdAt;}}
